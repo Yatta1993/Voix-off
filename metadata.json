@@ -1,0 +1,6 @@
+{
+  "name": "VoxEmote AI",
+  "description": "Convertisseur de texte en voix humaine professionnelle avec sélection d'émotions par IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
